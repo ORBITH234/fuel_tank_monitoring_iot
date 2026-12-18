@@ -28,3 +28,5 @@ Difference: 200L flagged as loss / theft
 
 ## Firmware
 See `esp32_firmware.ino`
+## App
+See `main.dart` - Flutter dashboard that shows live tank level from Firebase.
